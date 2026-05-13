@@ -1,0 +1,3 @@
+admin admin123/ super admin
+admin1 admin 1/ admin		
+reg reg/ regular user
